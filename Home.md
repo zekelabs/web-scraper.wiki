@@ -43,6 +43,7 @@ win = Tk()
 pat_num = StringVar()
 
 def epregister():
+
     patent_num = pat_num.get()
 
     driver = webdriver.Chrome()
