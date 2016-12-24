@@ -29,4 +29,5 @@ Details     : We receive patent related data from various sources. Objective wit
 * NLTK
 * OOPS
 * RegEx
+* Matplotlib
 * Reading data from different sources & doing data cleanup
