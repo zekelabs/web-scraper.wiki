@@ -11,6 +11,7 @@
 
 ###Summary
 Project Name : Patent Search Automation Engine for Web
+
 Details      : This product consist of a web crawler that uses results of popular search engines for various combinations                       of patent keywords. Top/Relevant results are stored in relational databases. The query keywords are also stored in databases for automated,repeated lookup in search engines.Notification is generated if there are any updates. Using django a web interfaces is available to view results & past records.       
 
 ###Key Skills
@@ -23,6 +24,7 @@ Details      : This product consist of a web crawler that uses results of popula
 * From above two sources, you need to search some information for keywords using NLTK.
 
 Project     : Analysis Tool for generating Patent reports
+
 Details     : We receive patent related data from various sources. Objective with this project is to make patent intelligence out of the data. This requires churning patent data from different sources like databases, pdf, exel, csv etc using NLTK & generating reports (graphs, charts) which can help in decision making. 
 
 ###Skillset 
